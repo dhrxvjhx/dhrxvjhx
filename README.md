@@ -1,76 +1,11 @@
-<h1 align="center">Hi there 👋, I'm Dhruv</h1>
+# 💫 Hi There, I'm Dhruv
 
-<p align='center'>
-  <a href="https://instagram.com/dhruv.jhaa">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
-  </a>
-  <a href="https://twitter.com/dhrxvjhx">
-    <img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://dhruv-snap.netlify.app">
-    <img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" />
-  </a>
-  <a href="https://linkedin.com/in/dhruv-jha">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <!--a href="https://dribbble.com/dhrxvjhx">
-    <img src="https://img.shields.io/badge/Dribbble-ea4c89?style=for-the-badge&logo=dribbble&logoColor=white" />
-  </a-->
-</p>    
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dhruv.jhaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dhruv-jha) 
 
-<p align='center'>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=dhrxvjhx&show_icons=true&count_private=true&theme=material-palenight" height="150"/>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhrxvjhx&layout=compact&theme=material-palenight" height="150" />
-</p>
-         
-<!--p align='center'>
-  📫 How to reach me: <a href='mailto:developer.dhruvjha@gmail.com'><img src="https://img.shields.io/badge/gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p-->
-
-<h3 align="center">My Skills:</h3>
-<p align="center">  
-  <!--HTML-->
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white"></a>&nbsp;
-  <!--CSS-->
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white"></a>&nbsp;
-  <!--JavaScript-->
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"></a>&nbsp;
-  <!--NodeJS
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/node.js%20-%23000000.svg?&style=for-the-badge&logo=node.js&logoColor=white"></a><br>
-  <!--React
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>&nbsp;
-  <!--Python-->
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white"></a>&nbsp;
-  <!--Django
-  <a href="https://github.com/dhrxvjhx"><img src="https://img.shields.io/badge/django%20-%23092E20.svg?&style=for-the-badge&logo=django&logoColor=white"></a>&nbsp;
-  -->
-</p>
-
-
-<!--
-<p align ='center'>
-  Workspace 💻 :<br/>
-  <a href="https://github.com/dhruvjha11"><img src="https://img.shields.io/badge/windows-0078D6?logo=windows&logoColor=white&style=for-the-badge"></a>&nbsp;
-  <a href="https://github.com/dhruvjha11"><img src="https://img.shields.io/badge/amd-Ryzen%203%203200U-%23ED1C24.svg?&style=for-the-badge&logo=amd&logoColor=white"></a>&nbsp;
-</p>
--->
-
-<p align='center'>
-<a href="https://github.com/dhrxvjhx/Brooklyn99-Bot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dhrxvjhx&repo=Brooklyn99-Bot&theme=material-palenight" /></a>&nbsp; 
-<a href="https://github.com/dhrxvjhx/Dertin"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dhrxvjhx&repo=Dertin&theme=material-palenight" /></a>
-</p>
-
-<!--
-**dhruvjha11/dhruvjha11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=dhrxvjhx&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=dhrxvjhx&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhrxvjhx&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
