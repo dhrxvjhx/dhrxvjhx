@@ -14,11 +14,11 @@
 
 ### 👋 About me
 
-- 🎓 3rd-year **Computer Science** at SRMIST, plus the **BS in Data Science** at IIT Madras
+- 🎓 Final year **Computer Science** at SRMIST, plus the **BS in Data Science** at IIT Madras
 - 💼 Interned at **Kotak 811** (mobile app) and **Cygnet**, where I built a manufacturing manager for Jpoxy Polymers
 - 🏆 Led Team Ctrl+Alt+Delete to the **preliminary finals of Guidewire DEVTrails 2026** (top 15%)
 - 🕶️ Making **Snap AR lenses** for ~4 years, and I've shipped a Unity AR/VR therapy experience tried by 130+ people
-- 🧭 President of the **SRMMUN Society** · Webmaster at **ACM SIGCHI SRMIST**
+- 🧭 Joint-Secretary at **[AARUUSH](https://aaruush.org)** · Ex-President of the **SRMMUN Society** ·
 - 🔭 Building **[Dekhliya](https://dekhliya.app)**, an open-source movie and TV tracker for Indian streaming
 - 🎯 Looking for **SWE / full-stack** roles and internships
 
